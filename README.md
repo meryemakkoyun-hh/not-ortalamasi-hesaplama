@@ -1,67 +1,67 @@
-# Not Ortalaması Hesaplama Uygulaması
+# Öğrenci Not Hesaplama Uygulaması
 
-Programlamaya Giriş dersi projesi. Python ile yazılmış, terminalde çalışan bir not ortalaması hesaplama uygulamasıdır.
+Python ve Streamlit kullanılarak geliştirilmiş, derslerin dönem başarı
+notunu hesaplamaya yardımcı olan web uygulaması.
 
-**Geliştirici:** Meryem Akkoyun
+## Projenin Amacı
 
-## Ne yapar?
+Öğrencinin dersine ait sınav notlarını ve bu sınavların başarı notuna
+katkı yüzdelerini girerek ağırlıklı dönem notunu hesaplamasını sağlamak.
 
-- Kullanıcıdan ders sayısını, ders adlarını, vize ve final notlarını alır
-- Ders ortalamasını hesaplar (vize %40, final %60)
-- Her ders için harf notunu bulur
-- Genel ortalamayı, en yüksek ve en düşük notlu dersi gösterir
-- İstenirse sonuçları `sonuclar.txt` dosyasına kaydeder
-- Hatalı girişlerde (harf yazma, 0-100 dışı sayı) programı çökertmeden tekrar sorar
+## Özellikler
 
-## Nasıl çalıştırılır?
+-   Ders adı girme
+-   Vize notu ve vize ağırlığı belirleme
+-   Final notu ve final ağırlığı belirleme
+-   0--10 arasında kısa sınav ekleyebilme
+-   Her kısa sınav için ayrı not ve ağırlık girme
+-   Sınav ağırlıklarının toplamının %100 olup olmadığını kontrol etme
+-   Ağırlıklı dönem başarı notunu hesaplama
+-   Hesaplama sonucunu ekranda görüntüleme
 
-1. Bilgisayarda Python 3 kurulu olmalı
-2. `not_ortalamasi.py` dosyasını indir
-3. Terminalde dosyanın bulunduğu klasörde şu komutu çalıştır:
+## Kullanılan Teknolojiler
 
+-   Python
+-   Streamlit
+
+## Kurulum
+
+1.  Proje klasörünü bilgisayarınıza indirin veya klonlayın.
+
+2.  Terminali proje klasöründe açın.
+
+3.  Streamlit'i yükleyin:
+
+    ``` bash
+    py -m pip install streamlit
+    ```
+
+## Uygulamayı Çalıştırma
+
+Proje klasöründeki terminalde şu komutu çalıştırın:
+
+``` bash
+py -m streamlit run app.py
 ```
-python not_ortalamasi.py
-```
 
-4. Program sırayla ders sayısını, ders adını, vize ve final notlarını sorar
-5. Sonunda sonuçları gösterir ve dosyaya kaydetmek isteyip istemediğini sorar (`e` / `h`)
+Komut çalıştıktan sonra uygulama tarayıcıda açılır. Açılmazsa terminalde
+gösterilen `http://localhost:8501` adresini tarayıcıya yazın.
 
-## Örnek çıktı
+## Kullanım
 
-```
-=== SONUÇLAR ===
-Matematik: Vize 70.0, Final 80.0 -> Ortalama 76.00 (CB)
+1.  Dersin adını girin.
+2.  Vize ve final notlarını girin.
+3.  Vize ve final ağırlıklarını belirleyin.
+4.  Kısa sınav varsa sayısını seçin; her kısa sınavın notunu ve
+    ağırlığını girin.
+5.  Tüm sınav ağırlıklarının toplamının %100 olduğundan emin olun.
+6.  **Ortalamamı Hesapla** düğmesine basın.
 
-Genel ortalama: 76.00 (CB)
-En yüksek: Matematik (76.00)
-En düşük: Matematik (76.00)
-```
+## Hesaplama Hakkında
 
-## Kodun yapısı
+Uygulama, her sınav notunu kendi ağırlığıyla çarpar ve sonuçları
+toplayarak ağırlıklı dönem başarı notunu hesaplar. Sınav ağırlıklarının
+toplamı %100 değilse hesaplama yapılmaz.
 
-| Fonksiyon | Görevi |
-|---|---|
-| `not_al()` | Kullanıcıdan 0-100 arasında geçerli bir not alır, hatalı girişte tekrar sorar |
-| `harf_notu()` | Sayısal ortalamayı harf notuna (AA, BA, ... FF) çevirir |
-| `ders_ortalamasi()` | Vize %40 ve final %60 oranıyla ders ortalamasını hesaplar |
-| `dosyaya_kaydet()` | Sonuçları `sonuclar.txt` dosyasına yazar |
-| `main()` | Programın ana akışını yönetir |
-
-## Kullanılan Python konuları
-
-Değişkenler, `input` / `print`, `if-elif-else`, `for` ve `while` döngüleri, listeler, sözlükler, fonksiyonlar, hata yakalama (`try-except`), dosya işlemleri.
-
-## Yapay zeka kullanımı
-
-Bu proje, dersin yönergesi doğrultusunda yapay zeka araçlarından aktif olarak yararlanılarak geliştirilmiştir. Kullanılan araçlar ve katkıları aşağıda belirtilmiştir.
-
-**Proje fikri ve kapsam:** Proje konusu (not ortalaması hesaplama uygulaması) tarafımdan belirlenmiştir. ChatGPT (OpenAI) ile fikir aşamasında farklı proje seçenekleri üzerine görüş alışverişi yapılmış, Claude (Anthropic) ile uygulamanın kapsamı netleştirilmiştir.
-
-**Kodlama süreci:** Uygulamanın kaynak kodu Claude (Anthropic) ile birlikte geliştirilmiştir. Claude tarafından üretilen kodu geliştirme ortamına aktarıp çalıştırdım, farklı girdilerle test ettim ve her fonksiyonun görevini öğrenmek için sorular sordum. Dosyaya kaydetme özelliği, ikinci sürümde bu süreç içinde eklenmiştir.
-
-**Kurulum ve ortam desteği:** Python ve Visual Studio Code kurulumu sırasında karşılaşılan teknik sorunlarda ChatGPT'den ve Claude'dan destek alınmıştır.
-
-## Geliştirme fikirleri
-
-- Kredi ağırlıklı ortalama
-- Pencereli arayüz (Tkinter)
+> Not: Harf notu ve dersten geçme durumu bu uygulamada belirlenmez;
+> üniversitenin ve dersin değerlendirme kurallarına bağlıdır.
