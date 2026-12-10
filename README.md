@@ -1,67 +1,61 @@
-# Öğrenci Not Hesaplama Uygulaması
+🎓 Öğrenci Not Hesaplama Uygulaması
 
-Python ve Streamlit kullanılarak geliştirilmiş, derslerin dönem başarı
-notunu hesaplamaya yardımcı olan web uygulaması.
+Python ve Streamlit kullanılarak geliştirilen, öğrencilerin ders notlarını ve sınav ağırlıklarını girerek dönem başarı notlarını hesaplamalarını sağlayan web tabanlı bir uygulamadır.
 
-## Projenin Amacı
+🎯 Projenin Amacı
 
-Öğrencinin dersine ait sınav notlarını ve bu sınavların başarı notuna
-katkı yüzdelerini girerek ağırlıklı dönem notunu hesaplamasını sağlamak.
+Öğrencilerin vize, final ve kısa sınav notlarını kullanarak ağırlıklı dönem başarı notlarını kolay, hızlı ve doğru şekilde hesaplamalarına yardımcı olmak.
 
-## Özellikler
+✨ Özellikler
 
--   Ders adı girme
--   Vize notu ve vize ağırlığı belirleme
--   Final notu ve final ağırlığı belirleme
--   0--10 arasında kısa sınav ekleyebilme
--   Her kısa sınav için ayrı not ve ağırlık girme
--   Sınav ağırlıklarının toplamının %100 olup olmadığını kontrol etme
--   Ağırlıklı dönem başarı notunu hesaplama
--   Hesaplama sonucunu ekranda görüntüleme
+* Ders adı girme
+* Vize notu ve vize ağırlığı belirleme
+* Final notu ve final ağırlığı belirleme
+* Birden fazla kısa sınav ekleyebilme
+* Her kısa sınav için ayrı not ve ağırlık belirleme
+* Sınav ağırlıklarının toplamının %100 olmasını kontrol etme
+* Ağırlıklı dönem başarı notunu hesaplama
+* Hesaplama sonucunu ekranda görüntüleme
 
-## Kullanılan Teknolojiler
+🤖 Yapay Zekâ Kullanımı
 
--   Python
--   Streamlit
+Projenin geliştirme sürecinde üretken yapay zekâ araçlarından yararlanılmıştır.
 
-## Kurulum
+* ChatGPT ve Claude, Python kodlarının oluşturulması ve geliştirilmesi aşamalarında kullanılmıştır.
+* Kodlama sırasında karşılaşılan hataların tespit edilmesi ve çözülmesi için yapay zekâ desteği alınmıştır.
+* Uygulamanın işlevlerinin geliştirilmesi ve arayüzün düzenlenmesi aşamalarında yapay zekâdan yararlanılmıştır.
 
-1.  Proje klasörünü bilgisayarınıza indirin veya klonlayın.
+Not: Yapay zekâ araçları geliştirme sürecinde yardımcı olarak kullanılmıştır. Uygulamanın not hesaplama işlemleri Python kodlarıyla gerçekleştirilmektedir; uygulama içerisinde doğrudan bir yapay zekâ API bağlantısı bulunmamaktadır.
 
-2.  Terminali proje klasöründe açın.
+🛠️ Kullanılan Teknolojiler
 
-3.  Streamlit'i yükleyin:
+* Python
+* Streamlit
+* Üretken Yapay Zekâ Araçları (ChatGPT ve Claude)
 
-    ``` bash
-    py -m pip install streamlit
-    ```
+⚙️ Kurulum
 
-## Uygulamayı Çalıştırma
+Öncelikle Python’un bilgisayarda kurulu olması gerekir.
 
-Proje klasöründeki terminalde şu komutu çalıştırın:
+Gerekli kütüphaneyi yüklemek için terminalde:
 
-``` bash
-py -m streamlit run app.py
-```
+pip install streamlit
 
-Komut çalıştıktan sonra uygulama tarayıcıda açılır. Açılmazsa terminalde
-gösterilen `http://localhost:8501` adresini tarayıcıya yazın.
+Uygulamayı çalıştırmak için:
 
-## Kullanım
+streamlit run app.py
 
-1.  Dersin adını girin.
-2.  Vize ve final notlarını girin.
-3.  Vize ve final ağırlıklarını belirleyin.
-4.  Kısa sınav varsa sayısını seçin; her kısa sınavın notunu ve
-    ağırlığını girin.
-5.  Tüm sınav ağırlıklarının toplamının %100 olduğundan emin olun.
-6.  **Ortalamamı Hesapla** düğmesine basın.
+📂 Proje Dosyaları
 
-## Hesaplama Hakkında
+* app.py: Web uygulamasının kodları.
+* not_ortalamasi.py: Not hesaplama programının kodları.
+* README.md: Proje açıklaması ve kullanım bilgileri.
+* sonuclar.txt: Hesaplama sonuçlarının kaydedildiği metin dosyası.
 
-Uygulama, her sınav notunu kendi ağırlığıyla çarpar ve sonuçları
-toplayarak ağırlıklı dönem başarı notunu hesaplar. Sınav ağırlıklarının
-toplamı %100 değilse hesaplama yapılmaz.
+👩‍💻 Geliştirici
 
-> Not: Harf notu ve dersten geçme durumu bu uygulamada belirlenmez;
-> üniversitenin ve dersin değerlendirme kurallarına bağlıdır.
+Meryem Akkoyun
+
+Sakarya Üniversitesi – Matematik Bölümü
+
+Programlamaya Giriş Dersi Projesi
